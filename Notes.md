@@ -1,8 +1,9 @@
-## Dimensions and Metrics
+## GA - Dimensions and Metrics
 https://developers.google.com/analytics/devguides/reporting/core/dimsmets#mode=api&cats=traffic_sources,session
 
-## Reference
+## GA - Reference
 https://developers.google.com/analytics/devguides/reporting/core/v3/reference#metrics
+https://developers.google.com/analytics/devguides/config/mgmt/v3/mgmtReference/
 
-## DevGuide
+## GA - DevGuide
 https://developers.google.com/analytics/devguides/reporting/core/v3/coreDevguide
