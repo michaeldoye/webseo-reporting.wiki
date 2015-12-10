@@ -3,3 +3,6 @@ https://developers.google.com/analytics/devguides/reporting/core/dimsmets#mode=a
 
 ## Reference
 https://developers.google.com/analytics/devguides/reporting/core/v3/reference#metrics
+
+## DevGuide
+https://developers.google.com/analytics/devguides/reporting/core/v3/coreDevguide
