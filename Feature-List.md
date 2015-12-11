@@ -3,6 +3,8 @@
 https://docs.google.com/document/d/1aowWJ7g9JFzjsob-eFaVAx8JEEZgEB-n1whvUtWa2BM/edit
 <hr>
 
+### Traffic and Goals
+
 * Traffic sources summary
 * Organic Traffic - Current Month
 * Organic Traffic - Compared to previous month
